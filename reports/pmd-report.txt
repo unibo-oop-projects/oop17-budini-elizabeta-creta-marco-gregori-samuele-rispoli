@@ -1,0 +1,133 @@
+src/controller/HighScoreManagerImpl.java:51:	Parameter 'score' is not assigned and could be declared final
+src/controller/HighScoreManagerImpl.java:70:	Parameter 'list2' is not assigned and could be declared final
+src/controller/HighScoreManagerImpl.java:84:	Parameter 'list2' is not assigned and could be declared final
+src/controller/HighScoreManagerImpl.java:102:	Avoid empty catch blocks
+src/controller/MainApplication.java:6:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/controller/levels/LevelManager.java:24:	Use explicit scoping instead of the default package private level
+src/controller/levels/LevelManager.java:25:	Field levelCounter has the same name as a method
+src/model/BasicModel.java:27:	Overridable method 'start' called during object construction
+src/model/BasicModel.java:131:	These nested if statements could be combined
+src/model/ModelImpl.java:47:	Possible unsafe assignment to a non-final static field in a constructor.
+src/model/ModelImpl.java:50:	Possible unsafe assignment to a non-final static field in a constructor.
+src/model/ModelImpl.java:55:	Possible unsafe assignment to a non-final static field in a constructor.
+src/model/ModelImpl.java:238:	These nested if statements could be combined
+src/model/ModelImpl.java:322:	Avoid unnecessary if..then..else statements when returning booleans
+src/model/entities/FloorTileImpl.java:7:	Parameter 'dim' is not assigned and could be declared final
+src/model/entities/FloorTileImpl.java:7:	Parameter 'x' is not assigned and could be declared final
+src/model/entities/FloorTileImpl.java:7:	Parameter 'y' is not assigned and could be declared final
+src/model/entities/StairImpl.java:10:	Avoid unused private fields such as 'triggerL'.
+src/model/entities/StairImpl.java:10:	Perhaps 'triggerL' could be replaced by a local variable.
+src/model/entities/StairImpl.java:10:	Private field 'triggerL' could be made final; it is only initialized in the declaration or constructor.
+src/model/entities/StairImpl.java:11:	Avoid unused private fields such as 'triggerR'.
+src/model/entities/StairImpl.java:13:	Parameter 'dim' is not assigned and could be declared final
+src/model/entities/StairImpl.java:13:	Parameter 'x' is not assigned and could be declared final
+src/model/entities/StairImpl.java:13:	Parameter 'y' is not assigned and could be declared final
+src/model/levels/BasicLevelImpl.java:20:	Private field 'name' could be made final; it is only initialized in the declaration or constructor.
+src/model/levels/BasicLevelImpl.java:21:	Private field 'imageDirectory' could be made final; it is only initialized in the declaration or constructor.
+src/model/levels/BasicLevelImpl.java:24:	Private field 'donkeyKong' could be made final; it is only initialized in the declaration or constructor.
+src/model/levels/BasicLevelImpl.java:25:	Private field 'princess' could be made final; it is only initialized in the declaration or constructor.
+src/model/levels/BasicLevelImpl.java:27:	Private field 'floor' could be made final; it is only initialized in the declaration or constructor.
+src/model/levels/BasicLevelImpl.java:28:	Private field 'stairs' could be made final; it is only initialized in the declaration or constructor.
+src/model/test/LevelBuildTest.java:15:	Use explicit scoping instead of the default package private level
+src/model/test/LevelBuildTest.java:15:	Variables that are final and static should be all capitals, 'manager' is not all capitals.
+src/utilities/ImageLoader.java:32:	Avoid instantiation through private constructors from outside of the constructors class.
+src/view/BackgroundPanel.java:37:	Parameter 'image' is not assigned and could be declared final
+src/view/BackgroundPanel.java:44:	Parameter 'image' is not assigned and could be declared final
+src/view/BackgroundPanel.java:44:	Parameter 'style' is not assigned and could be declared final
+src/view/BackgroundPanel.java:45:	Overridable method 'setImage' called during object construction
+src/view/BackgroundPanel.java:53:	Parameter 'alignmentX' is not assigned and could be declared final
+src/view/BackgroundPanel.java:53:	Parameter 'alignmentY' is not assigned and could be declared final
+src/view/BackgroundPanel.java:53:	Parameter 'image' is not assigned and could be declared final
+src/view/BackgroundPanel.java:53:	Parameter 'style' is not assigned and could be declared final
+src/view/BackgroundPanel.java:54:	Overridable method 'setImage' called during object construction
+src/view/BackgroundPanel.java:64:	Parameter 'painter' is not assigned and could be declared final
+src/view/BackgroundPanel.java:65:	Overridable method 'setPaint' called during object construction
+src/view/BackgroundPanel.java:72:	Parameter 'image' is not assigned and could be declared final
+src/view/BackgroundPanel.java:80:	Parameter 'style' is not assigned and could be declared final
+src/view/BackgroundPanel.java:88:	Parameter 'painter' is not assigned and could be declared final
+src/view/BackgroundPanel.java:96:	Parameter 'alignmentX' is not assigned and could be declared final
+src/view/BackgroundPanel.java:104:	Parameter 'alignmentY' is not assigned and could be declared final
+src/view/BackgroundPanel.java:112:	Parameter 'component' is not assigned and could be declared final
+src/view/BackgroundPanel.java:122:	Avoid using if...else statements without curly braces
+src/view/BackgroundPanel.java:124:	Avoid using if...else statements without curly braces
+src/view/BackgroundPanel.java:130:	Parameter 'component' is not assigned and could be declared final
+src/view/BackgroundPanel.java:130:	Parameter 'constraints' is not assigned and could be declared final
+src/view/BackgroundPanel.java:143:	Parameter 'isTransparentAdd' is not assigned and could be declared final
+src/view/BackgroundPanel.java:153:	Parameter 'component' is not assigned and could be declared final
+src/view/BackgroundPanel.java:157:	Local variable 'scrollPane' could be declared final
+src/view/BackgroundPanel.java:158:	Local variable 'viewport' could be declared final
+src/view/BackgroundPanel.java:160:	Local variable 'c' could be declared final
+src/view/BackgroundPanel.java:172:	Parameter 'g' is not assigned and could be declared final
+src/view/BackgroundPanel.java:178:	Local variable 'd' could be declared final
+src/view/BackgroundPanel.java:179:	Local variable 'g2' could be declared final
+src/view/BackgroundPanel.java:186:	Avoid using if statements without curly braces
+src/view/BackgroundPanel.java:210:	Parameter 'g' is not assigned and could be declared final
+src/view/BackgroundPanel.java:211:	Local variable 'd' could be declared final
+src/view/BackgroundPanel.java:218:	Parameter 'g' is not assigned and could be declared final
+src/view/BackgroundPanel.java:219:	Local variable 'd' could be declared final
+src/view/BackgroundPanel.java:220:	Local variable 'width' could be declared final
+src/view/BackgroundPanel.java:221:	Local variable 'height' could be declared final
+src/view/BackgroundPanel.java:235:	Parameter 'g' is not assigned and could be declared final
+src/view/BackgroundPanel.java:236:	Local variable 'd' could be declared final
+src/view/BackgroundPanel.java:237:	Local variable 'insets' could be declared final
+src/view/BackgroundPanel.java:238:	Local variable 'width' could be declared final
+src/view/BackgroundPanel.java:239:	Local variable 'height' could be declared final
+src/view/BackgroundPanel.java:240:	Local variable 'x' could be declared final
+src/view/BackgroundPanel.java:241:	Local variable 'y' could be declared final
+src/view/GameFrame.java:21:	Perhaps 'gsPanel' could be replaced by a local variable.
+src/view/GameFrame.java:22:	Perhaps 'scorePanel' could be replaced by a local variable.
+src/view/GameFrame.java:24:	Perhaps 'gamescreen' could be replaced by a local variable.
+src/view/GameFrame.java:25:	Perhaps 'canvas' could be replaced by a local variable.
+src/view/GameFrame.java:63:	Parameter 'windowEvent' is not assigned and could be declared final
+src/view/GameScreen.java:7:	Avoid modifiers which are implied by the context
+src/view/GameScreen.java:14:	Avoid modifiers which are implied by the context
+src/view/GameScreen.java:22:	Avoid modifiers which are implied by the context
+src/view/GameScreenImpl.java:26:	Parameter 'canvas' is not assigned and could be declared final
+src/view/MenuFrame.java:25:	Variables that are final and static should be all capitals, 'screenRes' is not all capitals.
+src/view/MenuFrame.java:27:	It is somewhat confusing to have a field name matching the declaring class name
+src/view/MenuFrame.java:42:	Singleton is not thread safe
+src/view/MenuFrame.java:64:	Local variable 'icon' could be declared final
+src/view/MenuFrame.java:66:	Local variable 'iconHome' could be declared final
+src/view/MenuFrame.java:67:	Local variable 'iconInfo' could be declared final
+src/view/MenuFrame.java:68:	Local variable 'iconHigh' could be declared final
+src/view/MenuFrame.java:71:	Local variable 'homeCard' could be declared final
+src/view/MenuFrame.java:72:	Local variable 'infoCard' could be declared final
+src/view/MenuFrame.java:73:	Local variable 'highScoreCard' could be declared final
+src/view/MenuFrame.java:83:	Parameter 'e' is not assigned and could be declared final
+src/view/MenuFrame.java:84:	Local variable 'cl' could be declared final
+src/view/MenuFrame.java:85:	Local variable 'cmd' could be declared final
+src/view/MenuFrame.java:95:	Local variable 'cal' could be declared final
+src/view/MenuFrame.java:97:	Local variable 'menuButtons' could be declared final
+src/view/MenuFrame.java:98:	Local variable 'btnHome' could be declared final
+src/view/MenuFrame.java:99:	Local variable 'btnInfo' could be declared final
+src/view/MenuFrame.java:100:	Local variable 'btnHigh' could be declared final
+src/view/MenuFrame.java:105:	Local variable 'b' could be declared final
+src/view/MenuFrame.java:124:	Local variable 'pane' could be declared final
+src/view/MenuFrame.java:129:	Unnecessary use of fully qualified name 'java.awt.event.WindowAdapter' due to existing import 'java.awt.event.*'
+src/view/MenuFrame.java:131:	Parameter 'windowEvent' is not assigned and could be declared final
+src/view/MenuFrame.java:131:	Unnecessary use of fully qualified name 'java.awt.event.WindowEvent' due to existing import 'java.awt.event.*'
+src/view/ScoreLifePanel.java:22:	Possible unsafe assignment to a non-final static field in a constructor.
+src/view/ViewImpl.java:5:	No need to import a type that lives in the same package
+src/view/ViewImpl.java:20:	Avoid unnecessary constructors - the compiler will generate these for you
+src/view/ViewImpl.java:20:	Document empty constructor
+src/view/ViewImpl.java:23:	Use explicit scoping instead of the default package private level
+src/view/ViewImpl.java:27:	Use explicit scoping instead of the default package private level
+src/view/ViewImpl.java:39:	Use explicit scoping instead of the default package private level
+src/view/ViewInterface.java:14:	Avoid modifiers which are implied by the context
+src/view/menuPanels/HighScoresPanel.java:1:	Package name contains upper case characters
+src/view/menuPanels/HighScoresPanel.java:30:	Perhaps 'scores' could be replaced by a local variable.
+src/view/menuPanels/HighScoresPanel.java:45:	Local variable 'backgroundPanel' could be declared final
+src/view/menuPanels/HighScoresPanel.java:58:	Overridable method 'updateScores' called during object construction
+src/view/menuPanels/HighScoresPanel.java:66:	Local variable 'pair' could be declared final
+src/view/menuPanels/HomePanel.java:1:	Package name contains upper case characters
+src/view/menuPanels/HomePanel.java:22:	Perhaps 'newGame' could be replaced by a local variable.
+src/view/menuPanels/HomePanel.java:23:	Perhaps 'exit' could be replaced by a local variable.
+src/view/menuPanels/HomePanel.java:27:	Local variable 'background' could be declared final
+src/view/menuPanels/HomePanel.java:28:	Local variable 'iconNewGame' could be declared final
+src/view/menuPanels/HomePanel.java:29:	Local variable 'image' could be declared final
+src/view/menuPanels/HomePanel.java:30:	Local variable 'title' could be declared final
+src/view/menuPanels/HomePanel.java:31:	Local variable 'iconExit' could be declared final
+src/view/menuPanels/HomePanel.java:32:	Local variable 'backgroundPanel' could be declared final
+src/view/menuPanels/HomePanel.java:58:	Local variable 'buttonsPanel' could be declared final
+src/view/menuPanels/InfoPanel.java:1:	Package name contains upper case characters
+src/view/menuPanels/InfoPanel.java:61:	Local variable 'backgroundPanel' could be declared final

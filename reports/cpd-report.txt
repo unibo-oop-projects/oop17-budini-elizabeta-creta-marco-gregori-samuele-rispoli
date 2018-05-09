@@ -1,0 +1,14 @@
+Found a 2 line (57 tokens) duplication in the following files: 
+Starting at line 43 of /datadisk/danysk/Downloads/oop17-budini-elizabeta-creta-marco-gregori-samuele-rispoli/src/controller/levels/BasicLevelBuilder.java
+Starting at line 45 of /datadisk/danysk/Downloads/oop17-budini-elizabeta-creta-marco-gregori-samuele-rispoli/src/controller/levels/BasicLevelBuilder.java
+Starting at line 47 of /datadisk/danysk/Downloads/oop17-budini-elizabeta-creta-marco-gregori-samuele-rispoli/src/controller/levels/BasicLevelBuilder.java
+
+                    mario = new MarioImpl(Double.parseDouble(sc.next()), Double.parseDouble(sc.next()), new Dimension(Integer.parseInt(sc.next()), Integer.parseInt(sc.next())));
+                } else if (tmp.equals("donkey_kong")) {
+=====================================================================
+Found a 2 line (51 tokens) duplication in the following files: 
+Starting at line 49 of /datadisk/danysk/Downloads/oop17-budini-elizabeta-creta-marco-gregori-samuele-rispoli/src/controller/levels/BasicLevelBuilder.java
+Starting at line 51 of /datadisk/danysk/Downloads/oop17-budini-elizabeta-creta-marco-gregori-samuele-rispoli/src/controller/levels/BasicLevelBuilder.java
+
+                    floor.add(new FloorTileImpl(Double.parseDouble(sc.next()), Double.parseDouble(sc.next()), new Dimension(Integer.parseInt(sc.next()), Integer.parseInt(sc.next()))));
+                } else if (tmp.equals("stair")) {
